@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FutureTech | Technology & Software</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #081225;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #101e36;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #35c9ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 12px;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #102c59, #075985);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #35c9ff;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 550px;
+    margin: 0 auto 25px;
+    color: #d6e9ff;
+}
+
+.btn {
+    display: inline-block;
+    background: #18b9ed;
+    color: #061225;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #35c9ff;
+    font-size: 29px;
+    margin-bottom: 18px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #d3ddeb;
+}
+
+.services {
+    background: #101e36;
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    max-width: 900px;
+    margin: 30px auto 0;
+}
+
+.service {
+    background: #192b49;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #29496e;
+}
+
+.service h3 {
+    color: #35c9ff;
+    margin-bottom: 10px;
+}
+
+.service p {
+    color: #d3ddeb;
+}
+
+.contact p {
+    color: #d3ddeb;
+    margin-bottom: 20px;
+}
+
+footer {
+    background: #050d1b;
+    text-align: center;
+    padding: 22px;
+    color: #aabbd0;
+    font-size: 14px;
+}
+
+@media(max-width: 500px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FutureTech.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to <span>FutureTech</span></h1>
+    <p>
+        Building Digital Solutions for Tomorrow.
+        हम तकनीक की मदद से भविष्य को बेहतर बनाने का प्रयास करते हैं।
+    </p>
+    <a href="#services" class="btn">Explore Services</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About FutureTech</h2>
+    <p>
+        FutureTech एक नई टेक्नोलॉजी और सॉफ्टवेयर कंपनी है।
+        हमारा उद्देश्य आधुनिक तकनीक के माध्यम से लोगों और
+        व्यवसायों की समस्याओं का समाधान करना है।
+    </p>
+</section>
+
+<section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-list">
+
+        <div class="service">
+            <h3>🌐 Website Development</h3>
+            <p>आधुनिक और मोबाइल के अनुकूल वेबसाइट बनाना।</p>
+        </div>
+
+        <div class="service">
+            <h3>💻 Software Solutions</h3>
+            <p>व्यवसायों के लिए उपयोगी सॉफ्टवेयर समाधान।</p>
+        </div>
+
+        <div class="service">
+            <h3>📱 App Development</h3>
+            <p>मोबाइल ऐप के नए विचारों पर काम करना।</p>
+        </div>
+
+        <div class="service">
+            <h3>🤖 AI Technology</h3>
+            <p>आर्टिफिशियल इंटेलिजेंस आधारित समाधान।</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>
+        FutureTech के साथ अपने नए डिजिटल विचारों की शुरुआत करें।
+    </p>
+    <button class="btn" onclick="contactMessage()">
+        Get in Touch
+    </button>
+</section>
+
+<footer>
+    © 2026 FutureTech. All Rights Reserved.
+</footer>
+
+<script>
+function contactMessage() {
+    alert("Thank you for visiting FutureTech! Contact details will be added soon.");
+}
+</script>
+
+</body>
+</html>
